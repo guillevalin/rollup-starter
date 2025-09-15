@@ -21,47 +21,43 @@ publish = false
 rust-version = "1.88"
 
 [workspace.dependencies]
-sov-address = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1", features = [
-  "evm",
-] }
-sov-accounts = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-api-spec = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-attester-incentives = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-chain-state = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-bank = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-blob-storage = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-paymaster = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-capabilities = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-celestia-adapter = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-cli = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-db = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-hyperlane-integration = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1", features = [
-  "evm",
-] }
-sov-kernels = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-ledger-apis = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-mock-da = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-mock-zkvm = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-modules-api = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-modules-rollup-blueprint = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-modules-stf-blueprint = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-uniqueness = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-operator-incentives = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-prover-incentives = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-revenue-share = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-risc0-adapter = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-sp1-adapter = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-rollup-interface = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-sequencer = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-sequencer-registry = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-soak-testing = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-state = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-stf-runner = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-test-utils = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-rollup-apis = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-universal-wallet = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-zkvm-utils = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-build = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
+sov-address = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero", features = ["evm"] }
+sov-accounts = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-api-spec = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-attester-incentives = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-chain-state = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-bank = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-blob-storage = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-paymaster = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-capabilities = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-celestia-adapter = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-cli = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-db = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-hyperlane-integration = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero", features = ["evm"] }
+sov-kernels = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-ledger-apis = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-mock-da = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-mock-zkvm = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-modules-api = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-modules-rollup-blueprint = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-modules-stf-blueprint = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-uniqueness = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-operator-incentives = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-prover-incentives = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-revenue-share = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-risc0-adapter = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-sp1-adapter = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-rollup-interface = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-sequencer = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-sequencer-registry = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-soak-testing = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-state = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-stf-runner = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-test-utils = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-rollup-apis = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-universal-wallet = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-zkvm-utils = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
+sov-build = { git = "https://github.com/nicarq/sovereign-sdk.git", branch = "nico/ligero" }
 stf-starter = { path = "./crates/stf", default-features = false }
 stf-starter-declaration = { path = "./crates/stf/stf-declaration", default-features = false }
 value-setter = { path = "./examples/value-setter" }

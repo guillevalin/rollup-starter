@@ -77,7 +77,14 @@ GAS_TO_CHARGE_PER_BYTE_HASH_UPDATE = [10, 10]
 DEFAULT_GAS_TO_CHARGE_PER_BYTE_SIGNATURE_VERIFICATION = [1, 1]
 # The fixed cost of verifying a signature
 DEFAULT_FIXED_GAS_TO_CHARGE_PER_SIGNATURE_VERIFICATION = [100, 100]
-# --- End Gas parameters to specify how to charge gas for hashing ---
+# --- End Gas parameters to specify how to charge gas for signature verification ---
+
+# --- Gas parameters for EVM ---
+# The default gas to charge per EVM gas unit
+DEFAULT_GAS_TO_CHARGE_PER_EVM_GAS = [1, 1]
+# The threshold for pruning EVM blocks
+EVM_BLOCK_PRUNING_THRESHOLD = 1000
+# --- End Gas parameters for EVM ---
 
 # Maximum amount of gas the sequencer can pay for the tx execution ---
 MAX_SEQUENCER_EXEC_GAS_PER_TX = [1_000_000_000, 1_000_000_000]
@@ -97,6 +104,10 @@ BIAS_BORSH_DESERIALIZATION = [1, 1]
 # The cost of deserializing a tx using Borsh
 TX_GAS_TO_CHARGE_PER_BYTE_BORSH_DESERIALIZATION = [1, 1]
 TX_BIAS_BORSH_DESERIALIZATION = [1, 1]
+
+# The cost of deserializing a tx using JSON
+TX_GAS_TO_CHARGE_PER_BYTE_JSON_DESERIALIZATION = [1, 1]
+TX_BIAS_JSON_DESERIALIZATION = [1, 1]
 
 # The cost of deserializing a proof using Borsh
 PROOF_GAS_TO_CHARGE_PER_BYTE_BORSH_DESERIALIZATION = [1, 1]
