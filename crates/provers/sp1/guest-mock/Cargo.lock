@@ -10866,8 +10866,7 @@ checksum = "5c3082ca00d5a5ef149bb8b555a72ae84c9c59f7250f013ac822ac2e49b19c64"
 [[package]]
 name = "wait-timeout"
 version = "0.2.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09ac3b126d3914f9849036f826e054cbabdc8519970b8998ddaf3b5bd3c65f11"
+source = "git+https://github.com/alexcrichton/wait-timeout.git#cce4ab9962d22c3cca552c6aad85cbd839c068b7"
 dependencies = [
  "libc",
 ]
