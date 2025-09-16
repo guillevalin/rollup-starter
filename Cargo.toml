@@ -21,47 +21,47 @@ publish = false
 rust-version = "1.88"
 
 [workspace.dependencies]
-sov-address = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1", features = [
+sov-address = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint", features = [
   "evm",
 ] }
-sov-accounts = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-api-spec = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-attester-incentives = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-chain-state = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-bank = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-blob-storage = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-paymaster = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-capabilities = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-celestia-adapter = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-cli = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-db = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-hyperlane-integration = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1", features = [
+sov-accounts = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-api-spec = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-attester-incentives = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-chain-state = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-bank = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-blob-storage = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-paymaster = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-capabilities = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-celestia-adapter = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-cli = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-db = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-hyperlane-integration = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint", features = [
   "evm",
 ] }
-sov-kernels = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-ledger-apis = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-mock-da = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-mock-zkvm = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-modules-api = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-modules-rollup-blueprint = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-modules-stf-blueprint = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-uniqueness = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-operator-incentives = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-prover-incentives = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-revenue-share = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-risc0-adapter = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-sp1-adapter = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-rollup-interface = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-sequencer = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-sequencer-registry = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-soak-testing = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-state = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-stf-runner = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-test-utils = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-rollup-apis = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-universal-wallet = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-zkvm-utils = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
-sov-build = { git = "https://github.com/Sovereign-Labs/sovereign-sdk.git", rev = "4671d116445263ba2e886056294b9eedb9779ba1" }
+sov-kernels = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-ledger-apis = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-mock-da = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-mock-zkvm = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-modules-api = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-modules-rollup-blueprint = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-modules-stf-blueprint = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-uniqueness = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-operator-incentives = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-prover-incentives = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-revenue-share = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-risc0-adapter = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-sp1-adapter = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-rollup-interface = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-sequencer = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-sequencer-registry = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-soak-testing = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-state = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-stf-runner = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-test-utils = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-rollup-apis = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-universal-wallet = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-zkvm-utils = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
+sov-build = { git = "https://github.com/nicarq/sovereign-sdk", branch = "rollup-starter-checkpoint" }
 stf-starter = { path = "./crates/stf", default-features = false }
 stf-starter-declaration = { path = "./crates/stf/stf-declaration", default-features = false }
 value-setter = { path = "./examples/value-setter" }
