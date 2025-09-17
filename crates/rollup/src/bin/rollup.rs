@@ -165,20 +165,16 @@ async fn main() {
 
 fn parse_prover_config() -> anyhow::Result<Option<RollupProverConfigDiscriminants>> {
     if let Some(value) = option_env!("SOV_PROVER_MODE") {
-        tracing::warn!("SOV_PROVER_MODE is set to {}, but proving is not currently supported. Ignoring prover config.", value);
-        Ok(None)
-        // TODO: Re-enable proving once https://github.com/Sovereign-Labs/sovereign-sdk-wip/issues/2814 is resolved
-        //
-        // let config = std::str::FromStr::from_str(value).inspect_err(|&error| {
-        //     tracing::error!(value, ?error, "Unknown `SOV_PROVER_MODE` value; aborting");
-        // })?;
-        // #[cfg(debug_assertions)]
-        // {
-        //     if config == RollupProverConfigDiscriminants::Prove {
-        //         tracing::warn!(prover_config = ?config, "Given RollupProverConfig might cause slow rollup progression if not compiled in release mode.");
-        //     }
-        // }
-        // Ok(Some(config))
+        let config = std::str::FromStr::from_str(value).inspect_err(|&error| {
+            tracing::error!(value, ?error, "Unknown `SOV_PROVER_MODE` value; aborting");
+        })?;
+        #[cfg(debug_assertions)]
+        {
+            if config == RollupProverConfigDiscriminants::Prove {
+                tracing::warn!(prover_config = ?config, "Given RollupProverConfig might cause slow rollup progression if not compiled in release mode.");
+            }
+        }
+        Ok(Some(config))
     } else {
         Ok(None)
     }
